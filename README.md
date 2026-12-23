@@ -102,7 +102,7 @@ An end-to-end mixed-signal audio pipeline that captures live speech with an elec
 
 ### 2. Install Python Dependencies
 ```bash
-pip install pyserial numpy sounddevice scipy
+pip install -r requirements.txt
 ```
 
 ### 3. Update COM Port & Start DSP Stream
